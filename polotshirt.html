@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stroven - Shop</title>
+  <link rel="stylesheet" href="navigationstyle.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js">
+</script>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+    <!-- Menu icon on the left -->
+    <div class="menu-icon" onclick="openNav()">&#9776;</div>
+
+    <h1 class="logo">Stroven</h1>
+</header>
+<!-- Sidebar Menu (opens from left) -->
+ <nav>
+<div id="mySidenav" class="sidenav">
+  <ul>
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="index.html">Home</a>
+  <a href="shop.html">Shop</a>
+  <!-- Categories Toggle -->
+    <li class="has-submenu">
+      <a href="javascript:void(0)" onclick="toggleMenu('categoriesMenu')">Categories ▾</a>
+        <ul id="categoriesMenu" class="submenu">
+        <li><a href="strovenessentials.html" onclick="closeAllmenus()">Stroven Essentials</a></li>
+        <li><a href="motorsport.html" onclick="closeAllmenus()">Motorsport</a></li>
+        <li><a href="polotshirt.html" onclick="closeAllmenus()">polo T-Shirt</a></li>
+        <li><a href="anime.html" onclick="closeAllmenus()">Anime</a></li>
+      </ul>
+  <a href="contact.html">Contact</a>
+  </ul>
+</div>
+ </nav>
+<!-- Overlay -->
+<div id="overlay" class="overlay" onclick="closeAllmenus()"></div>
+<!-- Overlay -->
+<div id="overlay" class="overlay" onclick="closeNav()"></div>
+  
+<main>
+    <h2>Polo T-Shirt Collection</h2>
+    <div class="products">
+<!-- Product 9 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src="https://i.ibb.co/vv6HtF7v/Whats-App-Image-2025-09-20-at-12-04-19-0bbd310b.jpg"  alt="image-34">
+      <div class="product-info">
+        <div class="product-title">Sky Blue Solid Polo T-Shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 2,000.00</span>
+          <span class="new-price">Rs. 799.00</span>
+           
+        </div>
+      </div>
+    <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button> 
+    </div>
+
+    <!-- Product 10 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src="https://i.ibb.co/gXd0VpM/Whats-App-Image-2025-09-20-at-12-04-09-0bce1641.jpg"  alt="image-34">
+      <div class="product-info">
+        <div class="product-title">Pink Solid Polo T-Shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 2,000.00</span>
+          <span class="new-price">Rs. 699.00</span>
+           
+        </div>
+      </div>
+    <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button> 
+    </div>
+
+    <!-- Product 11 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src="https://i.ibb.co/rGKjX3K7/Whats-App-Image-2025-09-20-at-12-04-27-f13c1674.jpg"  alt="image-34">
+      <div class="product-info">
+        <div class="product-title">Black Solid Polo T-Shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 2,000.00</span>
+          <span class="new-price">Rs. 699.00</span>
+           
+        </div>
+      </div>
+    <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button> 
+    </div>
+
+    <!-- Product 12 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src="https://i.ibb.co/QFxr61jP/Whats-App-Image-2025-09-20-at-12-03-58-56d65b7a.jpg"  alt="image-34">
+      <div class="product-info">
+        <div class="product-title">White Solid Polo T-Shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 2,000.00</span>
+          <span class="new-price">Rs. 699.00</span>
+           
+        </div>
+      </div>
+    <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button> 
+    </div>
+    </main>
+
+    <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="#">Search</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Contact Information</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p><a href="tel:8871279900">887-127-9900</a></p>
+        <p><a href="mailto:mail@chicc.world">mail@Stroven.world</a></p>
+      </div>
+
+      <!-- About -->
+      <div class="footer-col about">
+        <h3>About</h3>
+        <p>
+          Welcome to STROVEN! We specialize in unique, high-quality t-shirts that blend bold streetwear vibes with timeless classics. Designed to fit the Indian body type, our tees offer unmatched comfort and style. Join us and elevate your everyday style with our versatile, trendsetting tees.
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom note -->
+    <div class="footer-bottom">
+      <p>© 2025, STROVEN World Powered by Shopify</p>
+    </div>
+  </footer>
+</body>
+</html>
+  

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stroven | Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="categoriesstyle.css">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@700&family=Modak&display=swap" rel="stylesheet">
+<script src="script.js">
+</script>
+</head>
+<body>
+  
+  <!-- Header Section -->
+  <!-- Navigation Bar -->
+<!-- Navigation Bar -->
+<header>
+  <div class="navbar">
+    <!-- Menu icon on the left -->
+    <div class="menu-icon" onclick="openNav()">&#9776;</div>
+
+    <!-- Logo centered -->
+    <div class="logo">STROVEN</div>
+  </div>
+</header>
+
+<!-- Sidebar Menu (opens from left) -->
+ <nav>
+<div id="mySidenav" class="sidenav">
+  <ul>
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="index.html">Home</a>
+  <a href="shop.html">Shop</a>
+  <!-- Categories Toggle -->
+    <li class="has-submenu">
+      <a href="javascript:void(0)" onclick="toggleMenu('categoriesMenu')">Categories ▾</a>
+        <ul id="categoriesMenu" class="submenu">
+        <li><a href="strovenessentials.html" onclick="closeAllmenus()">Stroven Essentials</a></li>
+        <li><a href="motorsport.html" onclick="closeAllmenus()">Motorsport</a></li>
+        <li><a href="polotshirt.html" onclick="closeAllmenus()">polo T-Shirt</a></li>
+        <li><a href="anime.html" onclick="closeAllmenus()">Anime</a></li>
+      </ul>
+  <a href="contact.html">Contact</a>
+  </ul>
+</div>
+ </nav>
+<!-- Overlay -->
+<div id="overlay" class="overlay" onclick="closeAllmenus()"></div>
+<!-- Overlay -->
+<div id="overlay" class="overlay" onclick="closeNav()"></div>
+  
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>SALE 20% OFF</h2>
+      <p>Exclusive Stroven Collection 2025</p>
+      <a href="shop.html" class="btn">Shop Now</a>
+    </div>
+  </section>
+  <h2>New Arrival</h2>
+  <div class="product-grid">
+    
+    <!-- Product 1 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src= "https://i.ibb.co/MkHdmv6D/Whats-App-Image-2025-08-29-at-19-26-06-832b7e88.jpg" alt="The Godfather T-shirt">
+      <div class="product-info">
+        <div class="product-title">The Godfather Oversized T-shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 2,000.00</span>
+          <span class="new-price">Rs. 1,199.00</span>
+        </div>
+      </div>
+      <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button> 
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src=https://i.ibb.co/spwcDWRr/image1-jpg.jpg  alt="Carved Beauty T-shirt">
+      <div class="product-info">
+        <div class="product-title">Carved Beauty Oversized T-shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 1,299.00</span>
+          <span class="new-price">Rs. 799.00</span>
+           
+        </div>
+      </div>
+    
+      <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button> 
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src= "https://i.ibb.co/t9HyDQ1/image2-jpg.jpg"alt="image2-jpg" border="0"></a> 
+      <div class="product-info">
+        <div class="product-title">Mafia Oversized T-shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 2,000.00</span>
+          <span class="new-price">Rs. 1,199.00</span>
+        </div>
+      </div>
+    <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src="https://i.ibb.co/Lh83dN3L/image3-jpg.jpg alt="image3-jpg" border="0" /> 
+      <div class="product-info">
+        <div class="product-title">RB20 Oversized T-shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 1,500.00</span>
+          <span class="new-price">Rs. 999.00</span>
+        </div>
+      </div>
+      <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button> 
+      </div
+      
+
+          <!-- Product 5 -->
+    <div class="product-card">
+      <span class="sale-badge">Sale</span>
+      <img src="https://i.ibb.co/HpT6X4zF/image33.jpg" alt="image-33">
+      <div class="product-info">
+        <div class="product-title">Supra MK4 Oversized T-shirt</div>
+        <div class="price">
+          <span class="old-price">Rs. 1,500.00</span>
+          <span class="new-price">Rs. 999,00</span>
+        </div>
+      </div>
+      <button class="cart-btn" onclick="addToCart(this)">Add to Cart</button> 
+    </div>
+
+
+  </div>
+</body>
+</html>
+
+  <!-- Subscribe Section -->
+  <section class="subscribe">
+    <h2>Subscribe to our emails</h2>
+    <p>To unlock exclusive deals and special offers</p>
+    <form action="https://submit-form.com/l7e3fwCXc" class="subscribe-form">
+      <input type="email" name="email" placeholder="Email" required>
+     
+     <button type="submit"><i class="fas fa-arrow-right"></i></button>
+    </form>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="#">Search</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Contact Information</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p><a href="tel:8871279900">887-127-9900</a></p>
+        <p><a href="mailto:mail@chicc.world">mail@Stroven.world</a></p>
+      </div>
+
+      <!-- About -->
+      <div class="footer-col about">
+        <h3>About</h3>
+        <p>
+          Welcome to STROVEN! We specialize in unique, high-quality t-shirts that blend bold streetwear vibes with timeless classics. Designed to fit the Indian body type, our tees offer unmatched comfort and style. Join us and elevate your everyday style with our versatile, trendsetting tees.
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom note -->
+    <div class="footer-bottom">
+      <p>© 2025, STROVEN World Powered by Shopify</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+</body>
+</html>
